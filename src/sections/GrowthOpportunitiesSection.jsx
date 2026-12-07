@@ -16,7 +16,7 @@ const GrowthOpportunitiesSection = () => {
 
   const bottomCards = [
     {
-      title: "CSC and Jan Seva Kendra ",
+      title: "Jan Seva Kendra ",
       description: "operators expanding their service list",
       image: "/images/network-csc.jpeg",
       bgColor: "bg-[#0052C8]",

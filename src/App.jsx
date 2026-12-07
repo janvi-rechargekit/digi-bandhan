@@ -1,5 +1,4 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-//import AnnouncementBar from './components/AnnouncementBar';
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
 import ServicesIntroSection from './sections/ServicesIntroSection';
@@ -15,7 +14,10 @@ import AboutPage from './AboutPage';
 import AepsPage from './AepsPage';
 import ProductsTabsSection from './sections/ProductsTabsSection';
 import LoginPage from './components/LoginPage';
-import {homeFaqs} from './data'
+import {homeFaqs} from './data';
+import TermsAndConditionsPage from './TermsAndConditionsPage';
+import PrivacyPolicyPage from './PrivacyPolicyPage';
+import RefundCancellationPolicyPage from './RefundCancellationPolicyPage';
 import {LeadFormProvider } from './context/LeadFormContext';
 import BlogSection from './sections/BlogSection';
 import ScrollToTop from './components/ScrollToTop';
@@ -57,6 +59,19 @@ function App() {
 
         {/* Login Route */}
         <Route path="/login" element={<LoginPage />} /> 
+        <Route
+  path="/terms-and-conditions"
+  element={<TermsAndConditionsPage />}
+/>
+<Route
+  path="/privacy-policy"
+  element={<PrivacyPolicyPage />}
+/>
+<Route
+  path="/refund-cancellation-policy"
+  element={<RefundCancellationPolicyPage />}
+/>
+
       </Routes>
       </LeadFormProvider>
       
