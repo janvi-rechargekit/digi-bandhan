@@ -58,6 +58,10 @@ const FooterSection = () => {
                   className="h-auto w-[200px] object-contain"
                 />
               </a>
+              <p className="mt-4 max-w-[320px] text-left font-['Inter'] text-[14px] leading-6 text-[#555555]">
+                DSM-367, 3rd Floor, DLF Tower, Shivaji Marg, Moti Nagar,
+                West Delhi, New Delhi, Delhi, India – 110015.
+              </p>
             </div>
 
             {/* Links Columns */}
