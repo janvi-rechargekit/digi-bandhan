@@ -263,8 +263,8 @@ const ContactFormSection = () => {
                   Come say hello at our office HQ.
                 </p>
                 <div className="mt-1 flex flex-col font-['Inter'] text-[15px] font-medium text-[#5C4DFF] leading-relaxed">
-                  <span>DSM- 367, DLF Tower, Shivaji Marg, </span>
-                  <span> Ramesh Nagar, West Delhi, New Delhi,</span>
+                  <span>DSM- 367, 3rd Floor, DLF Tower, Shivaji Marg, </span>
+                  <span> Moti Nagar, West Delhi, New Delhi,</span>
                   <span>Delhi, India, 110015</span>
                 </div>
               </div>
