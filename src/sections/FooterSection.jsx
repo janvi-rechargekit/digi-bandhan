@@ -24,7 +24,6 @@ const FooterSection = () => {
     {
       heading: "Resources",
       links: [
-        { name: "Blog", path: "/blogs" },
         // { name: "FAQs", path: "#" },
         { name: "Privacy Policy", path: "/privacy-policy" },
         { name: "Refund & Cancellation Policy", path: "/refund-cancellation-policy" },
