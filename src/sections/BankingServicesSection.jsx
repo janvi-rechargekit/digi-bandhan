@@ -40,7 +40,9 @@ const bankingServices = [
 
 const BankingServicesSection = () => {
   return (
-    <section className="relative z-10 isolate w-full bg-white py-12 sm:py-16 lg:py-20 lg:-mt-22">
+    <section
+    id="banking-service"
+    className="relative z-10 isolate w-full bg-white py-12 sm:py-16 lg:py-20 lg:-mt-22">
       <div className="mx-auto w-full max-w-[1537px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto w-full max-w-[1250px]">
 

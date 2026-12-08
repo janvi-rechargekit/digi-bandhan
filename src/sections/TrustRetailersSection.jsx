@@ -17,15 +17,23 @@ const TrustRetailersSection = () => {
     },
     {
       image: "/images/trusted-retailers-card-3.png",
-      alt: "Instant settlements",
+      alt: "Timely settlements",
+      title: "Timely settlements",
+      description:
+        "Get your earnings on a fixed schedule, with clear visibility in your wallet.",
+      isThirdCard: true,
     },
     {
       image: "/images/trusted-retailers-card-4.png",
       alt: "Instant everything in one dashboard",
     },
     {
-      image: "/images/trusted-retailers-card-5.png",
-      alt: "24/7 dedicated support",
+      image: "/images/trusted-retailers-card-5.png?v=2",
+      alt: "Dedicated support",
+      title: "Dedicated support",
+      description:
+        "Get help with your questions and service-related issues from our support team.",
+      isFifthCard: true,
     },
     {
       image: "/images/trusted-retailers-card-6.jpeg",
@@ -125,6 +133,60 @@ const TrustRetailersSection = () => {
                           className="h-full w-full object-cover object-center"
                           draggable="false"
                         />
+                      </div>
+                    </div>
+
+                  ) : card.isThirdCard ? (
+                    <div className="relative w-full overflow-hidden rounded-[16px]">
+                      <img
+                        src={card.image}
+                        alt={card.alt}
+                        className="block h-auto w-full"
+                        draggable="false"
+                      />
+
+                      {/* Cover baked-in top text while keeping the rest of the image identical */}
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-x-0 top-0 h-[39%]"
+                        style={{
+                          background:
+                            "linear-gradient(90deg, #027D47 0%, #01703E 50%, #005D32 100%)",
+                          maskImage:
+                            "linear-gradient(to bottom, black 0%, black 88%, transparent 100%)",
+                          WebkitMaskImage:
+                            "linear-gradient(to bottom, black 0%, black 88%, transparent 100%)",
+                        }}
+                      />
+
+                      <div className="absolute inset-x-0 top-0 z-10 px-[7.5%] pt-[10%]">
+                        <h3 className="font-['Inter'] text-[20px] font-medium leading-[1.2] tracking-[-0.02em] text-white sm:text-[22px] lg:text-[22px] xl:text-[26px]">
+                          {card.title}
+                        </h3>
+
+                        <p className="mt-2.5 max-w-[94%] font-['Inter'] text-[14px] font-normal leading-[1.4] tracking-[-0.01em] text-white sm:text-[16px] lg:text-[15px] xl:text-[19px]">
+                          {card.description}
+                        </p>
+                      </div>
+                    </div>
+
+                  ) : card.isFifthCard ? (
+                    <div className="relative w-full overflow-hidden rounded-[16px]">
+                      <img
+                        src={card.image}
+                        alt={card.alt}
+                        className="block h-auto w-full"
+                        draggable="false"
+                      />
+
+                      <div className="absolute inset-x-0 top-0 z-10 px-[7.5%] pt-[10%]">
+                        <h3 className="font-['Inter'] text-[20px] font-medium leading-[1.2] tracking-[-0.02em] text-white sm:text-[22px] lg:text-[22px] xl:text-[26px]">
+                          {card.title}
+                        </h3>
+
+                        <p className="mt-2.5 max-w-[94%] font-['Inter'] text-[14px] font-normal leading-[1.4] tracking-[-0.01em] text-white sm:text-[16px] lg:text-[15px] xl:text-[19px]">
+                          {card.description}
+                        </p>
                       </div>
                     </div>
 

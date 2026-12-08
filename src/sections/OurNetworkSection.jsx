@@ -8,7 +8,7 @@ const OurNetworkSection = () => {
     {
       id: "csc",
       image: "/images/network-csc.jpeg",
-      alt: "CSC operator at Jan Seva Kendra",
+      alt: " Jan Seva Kendra",
     },
     {
       id: "banking",
@@ -58,9 +58,9 @@ const OurNetworkSection = () => {
                 {card.id === "csc" && (
                   <div className="absolute left-5 top-11 z-10 sm:left-6 sm:top-11 lg:left-7 lg:top-[43px]">
                     <p className="max-w-[480px] font-['Inter'] text-[24px] font-normal leading-[26px] tracking-[0px] text-[#FFFFFF]">
-                      CSC operators expanding 
+                     Distributors building a 
                       <br />
-                      their  service offerings
+                     wider business network
                     </p>
               </div>
             )}

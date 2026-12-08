@@ -1,6 +1,8 @@
 import { useState } from 'react';
+import { useLeadForm } from '../context/LeadFormContext';
 
 const ProductsTabsSection = () => {
+  const { openLeadForm } = useLeadForm();
   const [activeTab, setActiveTab] = useState('Sound box');
 
   const tabs = [
@@ -93,7 +95,7 @@ const ProductsTabsSection = () => {
           <div className="mx-auto w-full max-w-[1250px]">
             
             {/* Section Heading */}
-            <div className="mb-4 lg:mb-6">
+            <div className="mb-4 flex flex-col gap-3 sm:gap-4 lg:mb-6 lg:flex-row lg:items-start lg:justify-between lg:gap-8">
               <h2 className="font-['Inter'] text-[28px] font-semibold leading-[1.2] tracking-tight sm:text-[36px] lg:text-[42px]">
                 <span className="text-[#111111]">Aapke Business Ke Liye </span>
                 <br />
@@ -101,6 +103,9 @@ const ProductsTabsSection = () => {
                   Financial Aur Digital Solutions
                 </span>
               </h2>
+              <p className="max-w-[480px] font-['Inter'] text-[14px] font-normal leading-[1.5] text-[#4A4A4A] sm:text-[15px] lg:pt-1">
+               DigiBandhan provides services through authorised partners, subject to their terms, eligibility, availability, and applicable laws. Platform access does not grant banking or payment authorisation.
+              </p>
             </div>
 
             {/* Scrollable Tabs Navigation */}
@@ -158,12 +163,13 @@ const ProductsTabsSection = () => {
                   </p>
                   
                   <div className="mt-6">
-                    <a
-                      href="#contact"
-                      className="inline-flex items-center justify-center rounded-[6px] bg-[#5C4DFF] px-8 py-2.5 font-['Inter'] text-[15px] font-medium text-white transition-colors hover:bg-[#4B3FE0]"
+                    <button
+                      type="button"
+                      onClick={() => openLeadForm(`See Solutions - ${activeTab}`)}
+                      className="inline-flex cursor-pointer items-center justify-center rounded-[6px] bg-[#5C4DFF] px-8 py-2.5 font-['Inter'] text-[15px] font-medium text-white transition-colors hover:bg-[#4B3FE0]"
                     >
                       See Solutions
-                    </a>
+                    </button>
                   </div>
                 </div>
 

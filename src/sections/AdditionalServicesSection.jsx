@@ -1,7 +1,7 @@
 const AdditionalServicesSection = () => {
   return (
     <section
-    id="pan-card"
+    id="additional-services"
      className="relative z-50 isolate w-full bg-white pt-4 pb-12 sm:pt-6 sm:pb-16 lg:pt-8 lg:pb-20">
       <div className="mx-auto w-full max-w-[1537px] px-4 sm:px-6 lg:px-8">
 

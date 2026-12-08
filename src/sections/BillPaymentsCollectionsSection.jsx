@@ -64,7 +64,9 @@ const billPaymentServices = [
 
 const BillPaymentsCollectionsSection = () => {
   return (
-    <section className="relative z-20 isolate w-full bg-white pb-12 sm:pb-16 lg:pt-0 lg:pb-20">
+    <section
+    id="bill-payments"
+    className="relative z-20 isolate w-full bg-white pb-12 sm:pb-16 lg:pt-0 lg:pb-20">
       <div className="mx-auto w-full max-w-[1537px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto w-full max-w-[1250px]">
 

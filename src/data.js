@@ -1,15 +1,15 @@
 export const homeFaqs = [
   {
     question: "What is DigiBandhan?",
-    answer: "DigiBandhan is a digital financial services platform for retailers, distributors and individuals. It enables the partners to provide services such as AEPS,Micro ATM, mobile recharge, bill payments, UPI QR, travel bookings, etc, on a single platform."
+    answer: "DigiBandhan is a digital financial services platform for retailers, distributors and individuals. It enables the partners to provide services such as AEPS,Micro ATM, mobile recharge, bill payments, UPI QR, travel bookings, and more on a single platform."
   },
   {
     question: "Who can be a partner in DigiBandhan?",
-    answer: "DigiBandhan is open for Kirana store owners, mobile recharge shops, CSC operators, Jan Seva Kendra operators, independent agents, retailers, and distributors. You don’t even need a finance background to begin with."
+    answer: "DigiBandhan is open for Kirana store owners, mobile recharge shops, Jan Seva Kendra operators, independent agents, retailers, and distributors. You don’t even need a finance background to begin with."
   },
   {
     question: "How can I register with DigiBandhan?",
-    answer: "You can register by submitting your basic shop and personal details along with the required documents such as Aadhaar, PAN, and bank account details. Once you submit your application, the verification process begins."
+    answer: "Start by sharing your basic shop and contact details online. The required documents are then collected through approved, secure channels for verification. Once your eligibility and documents are successfully verified, you can log in and start offering services."
   },
   {
     question: "How much time is taken for the verification process in DigiBandhan?",
@@ -21,7 +21,7 @@ export const homeFaqs = [
   },
   {
     question: "How can I earn money through DigiBandhan?",
-    answer: "You earn commissions on eligible transactions completed through your platform. Whether customers withdraw cash, transfer money, pay bills, recharge, or book tickets, each transaction creates an earning opportunity for your business."
+    answer: "You earn commissions on eligible transactions completed through your platform. Whether customers withdraw cash, transfer money, pay bills, recharge, or book tickets, each eligible transaction can create an earning opportunity for your business."
   },
   
 ];

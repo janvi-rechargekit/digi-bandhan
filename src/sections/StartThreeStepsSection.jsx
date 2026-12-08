@@ -5,14 +5,14 @@ const StartThreeStepsSection = () => {
       title: "Register",
       image: "/images/step-register.png",
       description:
-        "The registration process is quick and simple. Enter your shop details, Aadhaar, PAN, and bank account details on your phone.",
+        "Start your application online by sharing a few basic details about your shop and your business. ",
     },
     {
       id: "verify",
       title: "Get verified",
       image: "/images/step-verify.png",
       description:
-        "Once you submit your details, we verify your documents and shop to complete the onboarding process. ",
+        "Once you have applied, submit your KYC documents through our secure, approved verification process. Your application is then reviewed, and approval depends on eligibility and successful verification.",
     },
     {
       id: "earn",

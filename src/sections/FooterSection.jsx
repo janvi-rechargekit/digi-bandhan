@@ -4,28 +4,28 @@ const FooterSection = () => {
     {
       heading: "Products",
       links: [
-        { name: "Banking service", path: "#" },
-        { name: "Bill Payments", path: "#" },
-        { name: "Digital Payment", path: "#" },
-        { name: "Travel Booking Service", path: "#" },
-        { name: "Additional Services", path: "#" },
+        { name: "Banking service", path: "/product#banking-service" },
+        { name: "Bill Payments", path: "/product#bill-payments" },
+        { name: "Digital Payment", path: "/product#digital-payment" },
+        { name: "Travel Booking Service", path: "/product#travel-booking" },
+        { name: "Additional Services", path: "/product#additional-services" },
       ],
     },
-    {
-      heading: "Opportunities",
-      links: [
-        { name: "Kirana Store", path: "#" },
-        { name: "DHT Shops", path: "#" },
-        { name: "CSC and Jan Seva Kendra", path: "#" },
-        { name: "Independent agents", path: "#" },
-        { name: "Small finance and banking", path: "#" },
-      ],
-    },
+    // {
+    //   heading: "Opportunities",
+    //   links: [
+    //     { name: "Kirana Store", path: "#" },
+    //     { name: "DHT Shops", path: "#" },
+    //     { name: "Jan Seva Kendra", path: "#" },
+    //     { name: "Independent agents", path: "#" },
+    //     { name: "Small finance and banking", path: "#" },
+    //   ],
+    // },
     {
       heading: "Resources",
       links: [
-        { name: "Blog", path: "#" },
-        { name: "FAQs", path: "#" },
+        { name: "Blog", path: "/blogs" },
+        // { name: "FAQs", path: "#" },
         { name: "Privacy Policy", path: "/privacy-policy" },
         { name: "Refund & Cancellation Policy", path: "/refund-cancellation-policy" },
       ],
@@ -114,7 +114,9 @@ const FooterSection = () => {
               <div className="flex items-center gap-[15px]">
                 {/* Facebook */}
                 <a
-                  href="#"
+                  href="https://www.facebook.com/profile.php?id=61597023523302"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex h-[46px] w-[46px] sm:h-[49px] sm:w-[49px] items-center justify-center rounded-full border border-[#E9EBF1] bg-white transition-all duration-200 hover:border-[#4D3ECA] hover:bg-[#F8F9FD] hover:shadow-sm"
                   aria-label="Facebook"
                 >
@@ -153,7 +155,9 @@ const FooterSection = () => {
 
                 {/* Twitter */}
                 <a
-                  href="#"
+                  href="https://x.com/home"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex h-[46px] w-[46px] sm:h-[49px] sm:w-[49px] items-center justify-center rounded-full border border-[#E9EBF1] bg-white transition-all duration-200 hover:border-[#4D3ECA] hover:bg-[#F8F9FD] hover:shadow-sm"
                   aria-label="Twitter"
                 >
@@ -192,7 +196,9 @@ const FooterSection = () => {
 
                 {/* Instagram */}
                 <a
-                  href="#"
+                  href="https://www.instagram.com/digibandhantechnology/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex h-[46px] w-[46px] sm:h-[49px] sm:w-[49px] items-center justify-center rounded-full border border-[#E9EBF1] bg-white transition-all duration-200 hover:border-[#4D3ECA] hover:bg-[#F8F9FD] hover:shadow-sm"
                   aria-label="Instagram"
                 >
