@@ -109,7 +109,7 @@ const Navbar = () => {
             to="/contact#talk-to-our-team"
             className="flex h-[38px] sm:h-[42px] w-[100px] sm:w-[110px] items-center justify-center rounded-[6px] bg-[#EF2042] font-['Inter'] text-[15px] sm:text-[16px] font-normal text-white transition-colors duration-300 hover:bg-[#D91637] lg:w-[120px] lg:text-[18px]"
           >
-            Sign Up
+            Join Us
           </Link>
         </div>
 
@@ -193,7 +193,7 @@ const Navbar = () => {
                 className="flex h-[48px] w-full items-center justify-center rounded-[6px] bg-[#EF2042] font-['Inter'] text-[16px] font-normal text-white transition-colors duration-300 hover:bg-[#D91637]"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
-                Sign Up
+                Join Us
               </Link>
             </div>
           </div>
